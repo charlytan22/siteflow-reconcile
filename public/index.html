@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SiteFlow Reconcile · Invoice review</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <div class="brand">SiteFlow <span>Reconcile</span></div>
+        <nav aria-label="Workspace">
+          <button data-page="review">Review</button
+          ><button data-page="activity">Activity</button
+          ><button data-page="case">Case study</button>
+        </nav>
+        <div class="demo">Simulation · USD</div>
+      </div>
+    </header>
+    <main class="shell" id="main" aria-busy="true">
+      <p class="loading">Sending the first batch to the local ERP…</p>
+    </main>
+    <dialog aria-labelledby="dialog-title" id="modal"></dialog>
+    <div id="notice" role="status" hidden></div>
+    <noscript>Enable JavaScript to open this local simulation.</noscript>
+  </body>
+</html>

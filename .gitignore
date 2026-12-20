@@ -1,0 +1,7 @@
+.data/
+node_modules/
+docs/research/
+docs/superpowers/
+*.log
+.env*
+
